@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Moko апп landing page</title>
+<link rel="icon" href="assets/moko-logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@700;800&family=Open+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="star" viewBox="0 0 40 40"><path d="M20 0l1.6 16.5L39 13 23 21l9 17-12-14-11 13 7-17L1 15l17.4 2.2z"/></symbol>
+  <symbol id="apple" viewBox="0 0 24 24"><path d="M16.4 12.6c0-2.3 1.9-3.4 2-3.5-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.8-3.5.8s-1.8-.8-3-.8c-1.5 0-3 .9-3.8 2.3-1.6 2.8-.4 7 1.2 9.3.8 1.1 1.7 2.4 2.9 2.3 1.2 0 1.6-.7 3-.7s1.8.7 3 .7 2-1.1 2.8-2.3c.9-1.3 1.2-2.5 1.3-2.6-.1 0-2.5-1-2.5-3.7zM14.1 5.8c.6-.8 1.1-1.8.9-2.8-.9 0-2 .6-2.7 1.4-.6.7-1.1 1.700-1 2.700 1.1.1 2.1-.5 2.800-1.3z"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M5 3.5v17c0 .8.9 1.3 1.6.9l14-8.500c.7-.4.7-1.400 0-1.800l-14-8.500C5.9 2.200 5 2.700 5 3.500z"/></symbol>
+</svg>
+
+<header class="wrap nav">
+  <a class="brand" href="#top"><img src="assets/moko-logo.png" alt="" width="36" height="36">Moko</a>
+  <nav id="menu" aria-label="Үндсэн цэс">
+    <a href="#features">Боломжууд</a>
+    <a href="#why">Яагаад Moko</a>
+    <a href="#who">Хэнд зориулсан</a>
+    <a href="#faq">Асуулт</a>
+  </nav>
+  <a class="btn" href="#download">Апп татах</a>
+  <button type="button" class="burger" aria-label="Цэс" aria-expanded="false" aria-controls="menu"><span></span></button>
+</header>
+
+<main id="top">
+
+<section class="wrap hero">
+  <svg class="star" style="left:-3%;top:2%"><use href="#star"/></svg>
+  <svg class="star" style="left:46%;top:66%"><use href="#star"/></svg>
+  <div class="hero-copy">
+    <div class="glow g-hero"></div>
+    <h1>Солонгост амьдралыг хялбар болгоё</h1>
+    <p>Солонгост аялах, амьдрах, суралцахад хэрэгтэй мэдээлэл, үйлчилгээ, зөвлөгөөг монгол хэлээр, нэг дороос.</p>
+    <div class="actions">
+      <a class="btn" href="#download">Эхлэх <span aria-hidden="true">⟶</span></a>
+      <a class="ghost" href="#features"><span class="ring"><svg><use href="#play"/></svg></span>Боломжуудыг үзэх</a>
+    </div>
+    <svg class="ribbon" viewBox="80 0 1080 700" aria-hidden="true">
+      <path class="r-fold" d="M980 100L1118 140L792 483H1128Q1142 483 1142 497V608Q1142 622 1128 622H652Q641 622 638 611L603 490Q600 478 609 469Z"/>
+      <path class="r-shade" d="M638 611L762 487V622H652Q641 622 638 611Z"/>
+      <path class="r-top" d="M90 535L1047 25Q1059 19 1065 30L1121 129Q1126 138 1116 143L200 633L170 582L101 685Z"/>
+      <g class="r-text" transform="translate(90 535) rotate(-28)">
+        <circle class="r-ring" cx="170" cy="69" r="32"/><text class="r-icon" x="170" y="81" text-anchor="middle">✦</text>
+        <text class="r-title" x="220" y="60">Визний хөтөч</text><text x="220" y="102">Хугацаа, бичиг баримт</text>
+        <path class="r-line" d="M598 32V108"/>
+        <circle class="r-ring" cx="665" cy="69" r="32"/><text class="r-icon" x="665" y="81" text-anchor="middle">?</text>
+        <text class="r-title" x="715" y="60">Асуулт хариулт</text><text x="715" y="102">Монголчуудын Q&amp;A</text>
+      </g>
+      <g class="r-text">
+        <text class="r-title r-diag" text-anchor="middle" transform="translate(815 386) rotate(-46)">Солонгост амьдралыг хялбар</text>
+        <path class="r-line" d="M762 487V618M908 487V618"/>
+        <use href="#star" x="807" y="524" width="56" height="56" fill="#fff"/>
+        <text class="r-title" x="932" y="543">Moko апп</text><text x="932" y="586">iOS · Android</text>
+      </g>
+    </svg>
+  </div>
+  <div class="hero-phones" aria-hidden="true">
+    <div class="stage">
+      <div class="p p1"><div class="phone"><img src="assets/screens/events.jpg" alt="Moko апп: эвент дэлгэц" width="640" height="1391"></div></div>
+      <div class="p p2"><div class="phone"><img src="assets/screens/visa.jpg" alt="Moko апп: визний хөтөч дэлгэц" width="640" height="1391"></div></div>
+      <div class="p p3"><div class="phone"><img src="assets/screens/stats.jpg" alt="Moko апп: нээлттэй мэдээлэл дэлгэц" width="640" height="1391"></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap split" id="features">
+  <div class="art"><div class="glow g-left"></div><i class="orbit"></i><div class="phone-slot"><div class="phone"><img src="assets/screens/home.jpg" alt="Moko апп: нүүр дэлгэц" width="640" height="1391"></div></div></div>
+  <div class="copy">
+    <p class="eyebrow">Боломжууд</p>
+    <h2>Өдөр бүр хэрэгтэй зүйлс</h2>
+    <div class="item"><h3><span class="dot c1">✦</span>Визний хөтөч</h3><p>Визийн төрөл бүрийн мэдээллийг уншиж, дуусах хугацаагаа оруулаад хэдэн хоног үлдсэнийг хараарай.</p></div>
+    <div class="item"><h3><span class="dot c2">✦</span>Өргөдлийн маягт үүсгэгч</h3><p>Мэдээллээ бөглөөд өргөдлийн маягтаа апп дотроосоо бэлэн болгоно.</p></div>
+    <div class="item"><h3><span class="dot c3">✦</span>Өдөрт нэг өгүүлбэр</h3><p>Нисэх буудал, дэлгүүр, эмнэлэг зэрэг бодит нөхцөлд хэрэглэх солонгос хэллэгийг өдөр бүр сураарай.</p></div>
+  </div>
+</section>
+
+<section class="wrap split flip" id="why">
+  <div class="art"><div class="glow g-right"></div><i class="orbit"></i><div class="phone-slot"><div class="phone"><img src="assets/screens/qa.jpg" alt="Moko апп: асуулт хариулт дэлгэц" width="640" height="1391"></div></div></div>
+  <div class="copy">
+    <p class="eyebrow">Яагаад Moko</p>
+    <h2>Гадаадад ганцаараа биш</h2>
+    <div class="item big"><h3><span class="badge">?</span>Асуугаад, хариулт ав</h3><p>Байр, ажил, сургууль, бичиг баримтын талаар асуултаа тавьж, өмнө нь туулсан хүмүүсийн туршлагаас суралцаарай. Эвент, мэдээ, блогоор дамжуулан эргэн тойронд юу болж байгааг мэдэж байна.</p></div>
+  </div>
+</section>
+
+<section class="wrap split">
+  <div class="art"><div class="glow g-left"></div><i class="orbit"></i><div class="phone-slot"><div class="phone"><img src="assets/screens/services.jpg" alt="Moko апп: үйлчилгээ дэлгэц" width="640" height="1391"></div></div></div>
+  <div class="copy">
+    <div class="item big"><h3><span class="badge">✦</span>Туслах хүнээ олоорой</h3><p>Орчуулагч, виз ба хуулийн зөвлөх, хөтөч, тээврийн үйлчилгээ үзүүлэгчдийг үнэлгээ, туршлагаар нь харьцуулж холбогдоно.</p></div>
+    <div class="item big"><h3><span class="badge">⌖</span>Ойр хавийн газрууд</h3><p>Танд ойр байгаа газруудыг зайгаар нь харж, нээлттэй эсэхийг шалгаад газрын зураг дээр нээнэ.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="who">
+  <div class="center"><p class="eyebrow ink">Хэнд зориулсан</p><h2>Таны нөхцөлд тохирно</h2></div>
+  <div class="split who">
+    <div class="art">
+      <div class="glow g-left"></div><i class="orbit wide"></i>
+      <div class="hub"><img src="assets/moko-logo.png" alt="Moko лого" width="132" height="132"></div>
+      <span class="sat s1">Оюутан</span><span class="sat s2">Ажилтан</span><span class="sat s3">Аялагч</span><span class="sat s4">Гэр бүл</span>
+    </div>
+    <div class="copy">
+      <h3 class="who-title" id="who-title">Оршин суугчдад</h3>
+      <p id="who-text">Визийн хугацаа, сунгалтын заавар, амьдралын мэдээлэл нүүр дэлгэцийн дээд хэсэгт харагдана.</p>
+      <div class="tabs" role="group" aria-label="Хэрэглэгчийн төрөл">
+        <button type="button" aria-pressed="true" data-t="Оршин суугчдад" data-x="Визийн хугацаа, сунгалтын заавар, амьдралын мэдээлэл нүүр дэлгэцийн дээд хэсэгт харагдана.">Оршин суугч</button>
+        <button type="button" aria-pressed="false" data-t="Аялагчдад" data-x="Богино хугацаагаар ирсэн бол эвент, мэдээ, хэрэгтэй хэллэгүүд түрүүлж харагдана.">Аялагч</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap faq" id="faq">
+  <p class="eyebrow">Асуулт хариулт</p>
+  <h2>Түгээмэл асуултууд</h2>
+  <div class="grid">
+    <article class="hot"><h3>Moko гэж юу вэ?</h3><p>Солонгост аялах, амьдрах, суралцах монголчуудад мэдээлэл, үйлчилгээ, зөвлөгөө өгөх апп.</p></article>
+    <article><h3>Ямар утсан дээр ажиллах вэ?</h3><p>iPhone болон Android утсанд App Store, Google Play-ээс татаж суулгана.</p></article>
+    <article><h3>Бүртгэлгүй үзэж болох уу?</h3><p>Зочноор орж үзэж болно. Маягт үүсгэх зэрэг зарим үйлчилгээнд бүртгэл шаардлагатай.</p></article>
+    <article class="hot"><h3>Визийн хугацаагаа яаж хянах вэ?</h3><p>Дуусах огноогоо оруулахад нүүр дэлгэц дээр үлдсэн хоног харагдана.</p></article>
+    <article class="hot"><h3>Үйлчилгээ үзүүлэгчээр бүртгүүлж болох уу?</h3><p>Болно. Moko-д бүртгүүлээд фрилансерийн мэдээллээ нэмнэ.</p></article>
+    <article><h3>Визийн мэдээллийг албан ёсных гэж үзэх үү?</h3><p>Апп доторх хөтөч нь лавлах зориулалттай. Эцсийн шийдвэрийн өмнө цагаачлалын албанаас баталгаажуулна уу.</p></article>
+  </div>
+</section>
+
+<section class="wrap" id="download">
+  <div class="cta">
+    <svg class="star light" style="left:46%;top:8%"><use href="#star"/></svg>
+    <svg class="star light" style="left:30%;bottom:10%"><use href="#star"/></svg>
+    <div class="cta-copy">
+      <h2>Эхлэхэд бэлэн үү?</h2>
+      <p>Moko-г татаж, Солонгос дахь амьдралаа арай амар болгоорой.</p>
+      <div class="actions">
+        <a class="store" href="https://apps.apple.com/kr/app/moko-app/id6754002044" target="_blank" rel="noopener"><svg><use href="#apple"/></svg>App Store</a>
+        <a class="store" href="https://play.google.com/store/apps/details?id=com.mokoapp" target="_blank" rel="noopener"><svg><use href="#play"/></svg>Google Play</a>
+      </div>
+    </div>
+    <div class="cta-phones" aria-hidden="true">
+      <div class="p c-a"><div class="phone"><img src="assets/screens/welcome.jpg" alt="Moko апп: нэвтрэх дэлгэц" width="640" height="1391"></div></div>
+      <div class="p c-b"><div class="phone"><img src="assets/screens/nearby.jpg" alt="Moko апп: ойр хавьд дэлгэц" width="640" height="1391"></div></div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap">
+  <div class="cols">
+    <div><a class="brand" href="#top"><img src="assets/moko-logo.png" alt="" width="36" height="36">Moko</a><p>Солонгост амьдралыг хялбар болгогч.</p></div>
+    <div><h4>Цэс</h4><a href="#features">Боломжууд</a><a href="#why">Яагаад Moko</a><a href="#faq">Асуулт</a></div>
+    <div><h4>Татах</h4><a href="https://apps.apple.com/kr/app/moko-app/id6754002044" target="_blank" rel="noopener">App Store</a><a href="https://play.google.com/store/apps/details?id=com.mokoapp" target="_blank" rel="noopener">Google Play</a></div>
+  </div>
+  <p class="copyright">© 2026 Moko.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
