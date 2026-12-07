@@ -114,12 +114,13 @@ section[id]{scroll-margin-top:24px}
 .c-a{left:10px;top:50px;transform:rotate(18deg) scale(.82);transform-origin:top left;margin-left:60px;z-index:2}
 .c-b{left:210px;top:90px;transform:rotate(18deg) scale(.74);transform-origin:top left}
 
-footer{padding-top:72px;padding-bottom:32px;font-size:14px}
-.cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-bottom:40px;border-bottom:1px solid #E3DDF3}
+footer.wrap{max-width:none;margin-top:80px;padding:56px max(24px,calc((100% - 1080px)/2)) 32px;background:var(--ink);color:#fff;font-size:14px}
+footer a:hover{color:var(--butter)}
+.cols{display:grid;grid-template-columns:2fr 1fr 1fr;gap:32px;padding-bottom:40px;border-bottom:1px solid rgba(255,255,255,.16)}
 .cols h4{font-size:18px;margin-bottom:14px}
 .cols a:not(.brand){display:block;padding:5px 0}
-.cols p{color:var(--muted);margin-top:12px}
-.copyright{text-align:center;color:var(--muted);font-size:12px;padding-top:24px}
+.cols p{color:#c9c2e6;margin-top:12px}
+.copyright{text-align:center;color:#c9c2e6;font-size:12px;padding-top:24px}
 
 /* ---------- Утасны хүрээ (дотор нь бодит screenshot, 1206×2622) ---------- */
 .phone{width:260px;background:#10101a;border:8px solid #10101a;border-radius:42px;box-shadow:0 30px 50px -20px rgba(27,12,69,.35),0 0 0 2px #77758a;position:relative;line-height:0}
