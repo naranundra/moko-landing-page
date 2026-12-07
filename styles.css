@@ -3,7 +3,7 @@
   color-scheme:light;
   --iris:#4A1DBA; --ink:#1B0C45; --navy:#1b1f4b; --muted:#66627A; --card:#F6F3FC; --bg:#fff;
   --butter:#FFF275; --cyan:#5AC8FF; --violet:#8C78FF; --rose:#FF78C8; --peach:#FFBE78;
-  --display:'Montserrat',system-ui,sans-serif; --body:'Open Sans',system-ui,sans-serif;
+  --display:'Montserrat','Noto Sans KR',system-ui,sans-serif; --body:'Open Sans','Noto Sans KR',system-ui,sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
@@ -27,6 +27,8 @@ section[id]{scroll-margin-top:24px}
 .btn:hover{background:var(--iris)}
 
 .burger{display:none}
+.lang{flex:none;width:44px;height:44px;margin-right:-24px;border:1.5px solid var(--ink);border-radius:8px;background:transparent;color:var(--ink);font:700 13px var(--display);cursor:pointer}
+:lang(ko) body,body:lang(ko){word-break:keep-all}
 
 .glow{position:absolute;border-radius:50%;filter:blur(60px);opacity:.6;pointer-events:none;z-index:-1}
 .g-hero{width:300px;height:260px;left:90px;top:-30px;background:radial-gradient(circle at 40% 40%,var(--violet),var(--rose) 55%,transparent 72%)}
@@ -130,7 +132,9 @@ footer{padding-top:72px;padding-bottom:32px;font-size:14px}
   .nav nav.open{display:flex}
   .nav nav a{padding:13px 0}
   .nav nav a+a{border-top:1px solid #E3DDF3}
-  .nav .btn{margin-left:auto}
+  .lang{margin:0 0 0 auto}
+  .nav{gap:8px}
+  .nav .btn{padding-inline:11px;font-size:13px;white-space:nowrap}
   .burger{display:grid;place-items:center;flex:none;width:44px;height:44px;border:1.5px solid var(--ink);border-radius:8px;background:transparent;cursor:pointer}
   .burger span,.burger span::before,.burger span::after{display:block;width:20px;height:2px;background:var(--ink);border-radius:2px}
   .burger span{position:relative}

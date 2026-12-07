@@ -2,8 +2,11 @@
 document.querySelectorAll('.tabs button').forEach((button) => {
   button.addEventListener('click', () => {
     document.querySelectorAll('.tabs button').forEach((b) => b.setAttribute('aria-pressed', String(b === button)));
-    document.getElementById('who-title').textContent = button.dataset.t;
-    document.getElementById('who-text').textContent = button.dataset.x;
+    [['who-title', button.dataset.t], ['who-text', button.dataset.x]].forEach(([id, key]) => {
+      const el = document.getElementById(id);
+      el.dataset.i18n = key;
+      el.textContent = t(key);
+    });
   });
 });
 
